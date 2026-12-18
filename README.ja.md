@@ -74,7 +74,7 @@ Steam のインディーホラーの名作 **『8番出口 (The Exit 8)』** 向
 | **`F7`** | **セーブの手動完全初期化** | セーブファイルと解放状態をバニラの新規ゲーム (未発見 35 個) に完全リセット |
 | **`F9`** | **異変 HUD の切り替え** | ゲーム画面左上のリアルタイム異変案内 HUD のオン/オフ |
 
-> 💡 ショートカットキーと動作オプションは [`Scripts/config.lua`](file:///H:/ue4ss%20mod%20test/the%20exit%208%20mods%20test/Exit8_MasterMod/Scripts/config.lua) で簡単に変更できます。
+> 💡 ショートカットキーと動作オプションは [`Scripts/config.lua`](Exit8_MasterMod/Scripts/config.lua) で簡単に変更できます。
 
 ---
 

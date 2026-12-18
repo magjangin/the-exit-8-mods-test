@@ -74,7 +74,7 @@ It provides an **instant Exit 8 cheat (1-Press Guaranteed Auto-Sustaining Mode)*
 | **`F7`** | **Manual full save reset** | Fully resets the save file and unlock state to a vanilla new game (35 undiscovered) |
 | **`F9`** | **Anomaly HUD toggle** | Turns the real-time anomaly guide HUD in the top-left corner of the game screen on/off |
 
-> 💡 Hotkeys and behavior options can be changed easily in [`Scripts/config.lua`](file:///H:/ue4ss%20mod%20test/the%20exit%208%20mods%20test/Exit8_MasterMod/Scripts/config.lua).
+> 💡 Hotkeys and behavior options can be changed easily in [`Scripts/config.lua`](Exit8_MasterMod/Scripts/config.lua).
 
 ---
 

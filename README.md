@@ -72,7 +72,7 @@
 | **`F7`** | **수동 세이브 완전 초기화** | 세이브 파일 및 해금 상태를 순정 새 게임(미발견 35개)으로 완전 리셋 |
 | **`F9`** | **이상현상 HUD 토글** | 게임 화면 좌측 상단의 실시간 이상현상 안내 HUD On/Off |
 
-> 💡 단축키 및 동작 옵션은 [`Scripts/config.lua`](file:///H:/ue4ss%20mod%20test/the%20exit%208%20mods%20test/Exit8_MasterMod/Scripts/config.lua)에서 손쉽게 변경할 수 있습니다.
+> 💡 단축키 및 동작 옵션은 [`Scripts/config.lua`](Exit8_MasterMod/Scripts/config.lua)에서 손쉽게 변경할 수 있습니다.
 
 ---
 

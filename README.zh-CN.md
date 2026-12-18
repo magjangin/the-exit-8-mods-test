@@ -74,7 +74,7 @@
 | **`F7`** | **手动完全重置存档** | 将存档文件和解锁状态完全重置为原版新游戏（35 个未发现） |
 | **`F9`** | **切换异常现象 HUD** | 开启/关闭游戏画面左上角的实时异常现象提示 HUD |
 
-> 💡 快捷键和行为选项可以在 [`Scripts/config.lua`](file:///H:/ue4ss%20mod%20test/the%20exit%208%20mods%20test/Exit8_MasterMod/Scripts/config.lua) 中轻松修改。
+> 💡 快捷键和行为选项可以在 [`Scripts/config.lua`](Exit8_MasterMod/Scripts/config.lua) 中轻松修改。
 
 ---
 
